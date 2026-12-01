@@ -10153,7 +10153,7 @@
     "mainTitle": "Versión principal",
     "mainTitleKana": "",
     "readingRomaji": "Bunbun bubuun! Bunbubuun!\nFunky na chichi shibori!",
-    "readingKana": "ぶんぶんぶぶーん　ぶんぶぶーん\nファンキーな乳絞り",
+    "readingKana": "ブンブンブブーン　ブンブブーン\nファンキーな　乳搾り",
     "readingKanaRomaji": "",
     "variants": [],
     "barCounts": [
@@ -10161,7 +10161,7 @@
     ],
     "tags": [],
     "createdAt": "2026-10-10T21:16:24Z",
-    "updatedAt": "2026-10-10T21:32:42.688Z"
+    "updatedAt": "2026-11-25T12:43:50Z"
   },
   {
     "id": "d5b36a90-88f0-4c70-98c3-91ea7fc50dbd",
@@ -11112,8 +11112,8 @@
     "startKanaRomaji": "",
     "mainTitle": "Versión principal",
     "mainTitleKana": "",
-    "readingRomaji": "Kiki Lala! Kuromi! Cinnamoroll Batsumaru Hello Kitty!\nKeroppi! My Melody! Donjara hoi tte shitteru~?\n(Minna daisuki! Pomupomu Purin!)",
-    "readingKana": "キキララ クロミ　シナモンばつ丸ハローキティ\nケロッピー マイメロディ　どんじゃらほいって知ってる〜？\n（みんな大好き　ポムポムプリン）",
+    "readingRomaji": "Kiki Lala! Kuromi!\nCinnamoroll! Batsumaru! Hello Kitty!\nKeroppi! My Melody!\nDonjara hoi tte shitteru~?\n(Minna daisuki! Pomupomu Purin~!)",
+    "readingKana": "キキ ララ クロミ\nシナモン バツ丸 ハローキティ\nケロッピー マイメロディ\nどんじゃらほいって知ってるー？\n（みんな大好きポムポムプリン～）",
     "readingKanaRomaji": "",
     "variants": [],
     "barCounts": [
@@ -11122,7 +11122,7 @@
     ],
     "tags": [],
     "createdAt": "2026-10-10T23:55:55.578Z",
-    "updatedAt": "2026-10-11T12:10:55.992Z"
+    "updatedAt": "2026-11-25T12:43:50Z"
   },
   {
     "id": "b5124561-3420-4610-b475-1bbbc69063d4",
@@ -13880,5 +13880,45 @@
     "tags": [],
     "createdAt": "2026-11-11T13:28:10Z",
     "updatedAt": "2026-11-11T13:28:10Z"
+  },
+  {
+    "id": "4bd40080-1a85-48c0-8d77-112f6a13eaa0",
+    "nameRomaji": "Nonfic MIX",
+    "nameKana": "のんふぃくmix",
+    "startRomaji": "",
+    "startKana": "",
+    "startKanaRomaji": "",
+    "mainTitle": "Versión principal",
+    "mainTitleKana": "",
+    "readingRomaji": "Amu! Miruku! Niina!\nKonose ni Nagatsuki! Kokoa Marin!\nAkairo wa~! Wankorune!\nMinase Piano tte shitteru~?",
+    "readingKana": "あむ  みるく  にいな\n恋星に永月  ここあまりん\n赤色は〜  わんこるね\n水瀬ぴあのって知ってる〜？",
+    "readingKanaRomaji": "",
+    "variants": [],
+    "barCounts": [
+      8
+    ],
+    "tags": [],
+    "createdAt": "2026-11-25T12:43:50Z",
+    "updatedAt": "2026-11-25T12:43:50Z"
+  },
+  {
+    "id": "0e5aa8f0-031c-4ecf-82e3-9d73ee103383",
+    "nameRomaji": "Sotsugyou MIX",
+    "nameKana": "卒業mix",
+    "startRomaji": "",
+    "startKana": "",
+    "startKanaRomaji": "",
+    "mainTitle": "Versión principal",
+    "mainTitleKana": "",
+    "readingRomaji": "Ganbare Ganbare Dekiru Dekiru!\nTsunagari Tsunagari Tsunagari Taiga!\nSotsugyou Sotsugyou Sotsugyougo!\nWanchan aru daro! Iya nai yo!\nJya Jyaa! Jya Jyaa! Tomodachi de!\nSuki Suki Suki Suki! Zutto suki!\nLINE no ID oshiete yo!\nMeiwaku choubun yamete oku!",
+    "readingKana": "頑張れ頑張れ出来る出来る\n繋がり繋がり繋がりタイガー\n卒業卒業卒業後\nワンチャンあるだろ いやないよ\nジャジャー ジャジャー 友達で\n好き好き好き好き ずっと好き\nLINEのID教えてよ\n迷惑長文やめておく",
+    "readingKanaRomaji": "",
+    "variants": [],
+    "barCounts": [
+      16
+    ],
+    "tags": [],
+    "createdAt": "2026-11-25T12:43:50Z",
+    "updatedAt": "2026-11-25T12:43:50Z"
   }
 ]
